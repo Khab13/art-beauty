@@ -1,0 +1,35 @@
+.RW_Slider {
+  position: relative;
+  width: 100%;
+  width: 560PX;
+  height: 692px;
+}
+
+.SliderItem {
+  max-width: 560px;
+  position: relative;
+}
+
+.btn {
+  position: absolute;
+  top: 40%;
+  left: -60px;
+width: 665px;
+  display: flex;
+  justify-content:space-between;
+  z-index: 10;
+}
+
+
+
+.after{
+ position: absolute;
+    bottom:0px;
+    z-index: 3;
+}
+
+.SliderItem img{
+width: 561px;
+height: 692px;
+opacity: 1;
+}

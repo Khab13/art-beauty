@@ -1,0 +1,119 @@
+.RW_Slider {
+  position: absolute;
+  bottom: -550px;
+  width: 100%;
+  overflow: visible; 
+}
+
+.SliderItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.SliderItem img {
+  width: 700px;
+  height: 500px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+
+.btn {
+  position: absolute;
+  top: 50%;
+  left: 20%;
+  right: 20%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+
+
+
+
+
+
+.sale{
+  position: absolute;
+  width: 450px ;
+  height: 350px;
+  background-color: #ffffff;
+  padding: 65px 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sale h5{
+font-weight: 500;
+font-size: 25px;
+line-height: 172%;
+text-align: center;
+color: var(--dark-title-color);
+}
+
+.sale .sModulo{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+
+}
+
+.sale .sModulo p{
+font-family: Kudryashev Display;
+font-weight: 400;
+font-size: 80px;
+line-height: 112.00000000000001%;
+letter-spacing: -2%;
+color: var(--secondary-title-color);
+}
+.sale .sModulo div{
+border: 1px solid #C4C4C4;
+height: 120px;
+}
+
+.sale .sModulo span{
+  font-family: Kudryashev Display;
+font-weight: 400;
+font-size: 36px;
+line-height: 86%;
+text-transform: uppercase;
+color: var(--dark-title-color);
+
+}
+
+.sale .sModulo span p{
+font-family: Montserrat;
+font-weight: 400;
+font-size: 20px;
+line-height: 86%;
+text-transform: uppercase;
+color: var(--dark-title-color);
+margin-top: 10px;
+
+
+}
+
+.sale button{
+font-weight: 400;
+font-size: 16px;
+line-height: 172%;
+letter-spacing: 5px;
+text-align: center;
+text-transform: uppercase;
+color: var(--secondary-title-color);
+display: flex;
+align-items: center;
+gap: 10px;
+
+}
+

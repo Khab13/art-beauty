@@ -1,0 +1,22 @@
+form input {
+  display: block;
+  width: 498px;
+  min-height: 94px;
+  margin-bottom: 10px;
+  padding: 8px;
+  background-color: #1d1d1a;
+  border: 1px solid #b68c6e;
+}
+form button {
+  width: 498px;
+  min-height: 94px;
+  padding: 10px 20px;
+  background-color: #1d1d1a;
+  border: 1px solid #b68c6e;
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 184%;
+  letter-spacing: 5%;
+  text-transform: uppercase;
+}

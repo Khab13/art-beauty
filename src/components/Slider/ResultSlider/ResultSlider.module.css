@@ -1,0 +1,48 @@
+.RW_Slider {
+  position: relative;
+  width: 100%;
+  max-width: 560PX;
+}
+
+.SliderItem {
+  max-width: 560px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.btn {
+  position: absolute;
+  top: 40%;
+  left: -60px;
+width: 665px;
+  display: flex;
+  justify-content:space-between;
+  z-index: 10;
+}
+
+
+.bitweenSlider{
+  width: 87px;
+height: 87px;
+opacity: 1;
+background: #DAB69E;
+box-shadow: 0px 0px 5px 0px #DBBF8DB5;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+z-index: 1;
+align-items: center;
+
+}
+
+.after{
+    position: relative;
+    bottom: 40px;
+}
+
+.SliderItem img{
+  width: 270px;
+  height: 570px;
+}

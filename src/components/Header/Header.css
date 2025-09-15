@@ -1,0 +1,220 @@
+header {
+  background: url("../../assets/images/png/header-bg.png") no-repeat;
+  position: relative;
+  min-height: 100vh;
+}
+
+.container {
+  display: block;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.header-dotted img:last-child {
+  display: none;
+}
+
+.header-dotted {
+  position: absolute;
+  right: 0;
+  top: 11px;
+}
+
+.header-text {
+  display: none;
+}
+
+nav {
+  padding: 11px 0;
+  margin-bottom: 47px;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-img img:last-child {
+  display: none;
+}
+
+.logo-lifting {
+  display: none;
+}
+
+.logo-address {
+  display: none;
+}
+
+nav .menu {
+  padding: 10px 0 0 0;
+}
+
+.menu-social {
+  display: none;
+}
+
+.hero h1 {
+  font-family: "Kudryashev Headline";
+  font-size: 30px;
+  line-height: 131%;
+  text-transform: uppercase;
+  color: var(--ligt-text-color);
+  max-width: 210px;
+  margin-bottom: 10px;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.hero p {
+  font-size: 12px;
+  line-height: 165%;
+  color: var(--ligt-text-color);
+  max-width: 180px;
+}
+
+.hero p span {
+  font-weight: 600;
+}
+
+.hero button {
+  position: relative;
+  left: -15px;
+}
+
+.hero button img:last-child {
+  display: none;
+}
+
+@media (min-width: 1440px) {
+  header {
+    background: url("../../assets/images/png/header-bg-d.png") no-repeat;
+    /* min-height: 200vh; */
+    position: relative;
+  }
+
+  .header-dotted img:first-child {
+    display: none;
+  }
+
+  .header-dotted img:last-child {
+    display: block;
+  }
+
+  .header-text {
+    display: block;
+    position: absolute;
+    right: 25px;
+    bottom: 180px;
+  }
+
+  nav {
+    padding: 0;
+    margin-bottom: 68px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+  }
+
+  .logo .logo-lifting {
+    display: block;
+    font-size: 14px;
+    line-height: 159%;
+    color: var(--ligt-text-color);
+    max-width: 173px;
+    margin-right: 35px;
+  }
+
+  .logo .logo-address {
+    display: block;
+    font-size: 14px;
+    line-height: 159%;
+    color: var(--ligt-text-color);
+    max-width: 242px;
+  }
+
+  .logo img:last-child {
+    display: block;
+    margin-right: 25px;
+  }
+
+  .logo-img img:first-child {
+    display: none;
+  }
+
+  .menu {
+    padding: 0;
+  }
+
+  .menu > img {
+    display: none;
+  }
+
+  .menu .menu-social {
+    display: flex;
+    column-gap: 35px;
+  }
+  .menu .menu-social-media {
+    display: flex;
+    column-gap: 40px;
+  }
+
+  .menu .menu-social-media img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .menu-call-number {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .menu-call-number a {
+    font-family: "Kudryashev Display";
+    font-weight: 700;
+    color: var(--ligt-text-color);
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 5%;
+  }
+
+  .menu-call-text {
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 100%;
+    color: var(--ligt-text-color);
+  }
+
+  .hero h1 {
+    font-size: 80px;
+    max-width: 580px;
+    margin-bottom: 40px;
+  }
+
+  .hero h1 span {
+    display: block;
+    font-size: 60px;
+  }
+
+  .hero p {
+    font-size: 23px;
+    max-width: 378px;
+    margin-bottom: 35px;
+  }
+
+  .hero button img:first-child {
+    display: none;
+  }
+
+  .hero button img:last-child {
+    display: block;
+  }
+}

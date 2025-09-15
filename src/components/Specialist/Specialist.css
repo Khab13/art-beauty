@@ -1,0 +1,13 @@
+.right{
+    position: relative;
+    height: 100%;
+}
+.img3{
+    position: absolute !important;
+    left: 86px;
+    top:62px;
+}
+
+.doctor {
+    display: block;
+}

@@ -1,0 +1,29 @@
+
+.PB_cards{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 65px;
+
+}
+.cardItem h3{
+font-family: Montserrat;
+font-weight: 600;
+font-size: 18px;
+line-height: 138%;
+letter-spacing: 0%;
+text-transform: uppercase;
+color:var(--dark-title-color);
+margin-top: 27px;
+}
+.cardItem p{
+font-family: Montserrat;
+font-weight: 400;
+font-size: 18px;
+line-height: 180%;
+color:var(--dark-text-color);
+margin-top: 15px;
+max-width: 320px;
+}
+.PB_cards div:nth-child(4) p{
+max-width: 280px;
+}

@@ -1,0 +1,488 @@
+.aptos {
+  min-height: 100vh;
+  background-color: #f0e3d9;
+  position: relative;
+}
+
+.aptos-line {
+  display: none;
+}
+
+.aptos-block {
+  margin-bottom: 20px;
+}
+
+.aptosDotted {
+  display: none;
+}
+
+.aptos-block-img-2 {
+  margin: -40px 15px 0 60px;
+}
+
+.aptos-block-img-1 {
+  margin: -10px 0 0 220px;
+}
+
+.aptos-block-img-3,
+.aptos-block-img-4 {
+  display: none;
+}
+
+.aptos-color {
+  width: 303px;
+  height: 263px;
+  background-color: var(--block-bg-color);
+  margin: -240px 0 0 15px;
+}
+
+.aptos-desc {
+  padding: 0 15px 41px 85px;
+}
+
+.aptos-desc h2 {
+  font-family: Kudryashev Display;
+  line-height: 105%;
+  letter-spacing: 4.96px;
+  text-transform: uppercase;
+}
+
+.aptos-desc h2:first-of-type {
+  color: var(--title-color);
+  font-size: 37px;
+  margin: -40px 0 15px -70px;
+}
+
+.aptos-desc h2:last-of-type {
+  color: var(--brown-text-color);
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.aptos-desc p {
+  font-size: 14px;
+  color: var(--title-color);
+  line-height: 180%;
+  margin-bottom: 10px;
+}
+
+.aptos-desc p:nth-of-type(1) {
+  margin-bottom: 25px;
+  line-height: 155%;
+  text-transform: uppercase;
+}
+
+.biogolia {
+  padding: 0 0 22px 0;
+}
+
+.biologiaEllipse {
+  display: none;
+}
+
+.biologia-images {
+  margin-bottom: 14px;
+}
+
+.biologiaSmallDotted {
+  display: none;
+}
+
+.biologia-img-2 {
+  margin: -180px 0 0 135px;
+}
+
+.biologia-img-3,
+.biologia-img-4 {
+  display: none;
+}
+
+.biologia-q {
+  margin-left: 15px;
+}
+
+.biologia-subtext p {
+  font-size: 14px;
+  line-height: 200%;
+  color: var(--dark-text-color);
+  margin: 0 16px 28px 85px;
+}
+
+.biologia-text p {
+  color: var(--brown-text-color);
+  font-size: 18px;
+  font-family: "Lora";
+  font-size: 18px;
+  line-height: 154%;
+  margin: -50px 16px 28px 85px;
+}
+
+.biologia-some-tex {
+  display: none;
+}
+
+.video {
+  padding: 0 0 63px 0;
+}
+
+.videot-download-wr {
+  position: relative;
+  width: 100%;
+  max-width: 1200px; /* максимум для десктопа */
+  margin: 0 auto;
+  padding-bottom: 56.25%;
+  background: #000;
+  overflow: hidden;
+}
+
+.video-download {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* или 'contain', если не хочешь обрезания */
+  cursor: pointer;
+}
+
+.video-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #f5e0d7;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  opacity: 0.4;
+}
+
+.video-clip-color {
+  height: 50px;
+  width: 235px;
+  background-color: var(--block-bg-color);
+  margin-left: 83px;
+}
+
+.video-desc {
+  padding: 0 15px;
+}
+
+.video-desc h2 {
+  font-size: 37px;
+  line-height: 110%;
+  margin: -30px 0 33px 0;
+}
+
+.video-desc h2 span:first-of-type {
+  color: var(--title-color);
+}
+
+.video-desc h2 span:last-of-type {
+  color: var(--brown-text-color);
+}
+
+.video-desc-item {
+  display: flex;
+  column-gap: 18px;
+  margin-bottom: 30px;
+}
+
+.video-desc-item > p {
+  font-size: 20px;
+  line-height: 180%;
+}
+
+.video-desc-item-block p:first-of-type {
+  font-family: Lora;
+  font-size: 23px;
+  line-height: 138%;
+  color: var(--dark-text-color);
+  margin-bottom: 14px;
+}
+
+.video-desc-item-block p:last-of-type {
+  font-size: 14px;
+  line-height: 180%;
+}
+
+.video-during {
+  padding: 0 15px;
+}
+
+.video-link > p {
+  display: none;
+}
+
+.vider-procedur-item {
+  padding: 33px 0;
+  border-bottom: 1px solid var(--brown-text-color);
+}
+
+.vider-procedur-item p:first-of-type {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 134%;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.vider-procedur-item p:last-of-type {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 105%;
+}
+
+@media (min-width: 1440px) {
+  .aptos-line {
+    display: block;
+    position: absolute;
+    left: 50px;
+    top: 20px;
+  }
+
+  .atpos-niti-row {
+    width: 100%;
+    padding: 0 0 0 100px;
+    display: flex;
+    position: relative;
+    margin-bottom: 160px;
+  }
+
+  .aptos-block-img-1,
+  .aptos-block-img-2 {
+    display: none;
+  }
+
+  .aptos-block-img-3,
+  .aptos-block-img-4 {
+    display: block;
+  }
+
+  .aptos-block-img-3 {
+    margin: -22px 0 0 520px;
+  }
+
+  .aptos-block-img-4 {
+    margin: 0 0 0 137px;
+  }
+
+  .aptos-color {
+    width: 832px;
+    height: 623px;
+    background-color: var(--block-bg-color);
+    margin: -580px 0 0 15px;
+  }
+
+  .aptos-desc {
+    padding: 0;
+    margin: 180px 0 0 -10px;
+    align-self: center;
+  }
+
+  .aptos-desc h2 {
+    line-height: 105%;
+    letter-spacing: 4.96px;
+    text-transform: uppercase;
+  }
+
+  .aptos-desc h2:first-of-type {
+    font-size: 88.57px;
+    margin-bottom: 13px;
+  }
+
+  .aptos-desc h2:last-of-type {
+    font-size: 76.76px;
+    margin: 0 0 13px 40px;
+  }
+
+  .aptos-desc p {
+    font-size: 16px;
+    color: var(--title-color);
+    margin: 0 0 13px 40px;
+    max-width: 548px;
+  }
+
+  .aptosDotted {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .biogolia {
+    padding: 0 0 150px 0;
+    position: relative;
+  }
+
+  .biologiaEllipse {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: -250px;
+  }
+
+  .biologia-img-desc {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+  }
+
+  .biologia-images {
+    margin-bottom: 14px;
+    order: 2;
+    position: relative;
+  }
+
+  .biologiaSmallDotted {
+    display: block;
+    position: absolute;
+    right: 50px;
+    bottom: 30px;
+  }
+
+  .biologia-img-1,
+  .biologia-img-2 {
+    display: none;
+  }
+
+  .biologia-img-3,
+  .biologia-img-4 {
+    display: block;
+  }
+
+  .biologia-img-4 {
+    margin: -300px 0 0 -350px;
+  }
+
+  .biologia-q {
+    margin-left: 15px;
+  }
+
+  .biologia-text {
+    order: 1;
+  }
+
+  .biologia-text p {
+    font-size: 35px;
+    line-height: 154%;
+    max-width: 560px;
+  }
+
+  .biologia-subtext {
+    display: flex;
+    column-gap: 123px;
+  }
+
+  .biologia-subtext-item.item-1 {
+    flex: 1 1 568px;
+  }
+
+  .biologia-subtext-item.item-2 {
+    flex: 1 1 570px;
+  }
+
+  .biologia-subtext-item p {
+    font-size: 18px;
+    line-height: 200%;
+    color: var(--dark-text-color);
+    margin: 0 15px 0 85px;
+  }
+
+  .biologia-some-tex {
+    display: block;
+    position: absolute;
+    left: -150px;
+    top: 0;
+  }
+
+  .video {
+    padding: 0 0 119px 0;
+  }
+
+  .video-wrapper {
+    display: flex;
+    column-gap: 50px;
+    padding: 200px 0 0 0;
+    margin-bottom: 300px;
+  }
+
+  .videot-download-wr {
+    position: relative;
+    width: 100%;
+    max-width: 580px; /* максимум для десктопа */
+    height: 660px;
+    margin: 0 0 0 100px;
+    padding-bottom: 56.25%;
+    background: #000;
+    overflow: hidden;
+  }
+
+  .video-clip-color {
+    height: 534px;
+    width: 700px;
+    background-color: var(--block-bg-color);
+    margin: -800px 0 0 0;
+  }
+
+  .video-video {
+    margin: -50px 0 0 550px;
+    position: relative;
+    z-index: 20;
+    display: block;
+  }
+
+  .video-desc h2 {
+    font-size: 85px;
+    line-height: 90%;
+    margin: -190px 0 70px -140px;
+    position: relative;
+    z-index: 20;
+  }
+
+  .video-desc-item-block {
+    display: flex;
+    column-gap: 44px;
+    align-items: center;
+  }
+
+  .video-desc-item-block p:first-of-type {
+    flex: 1 1 199px;
+    font-size: 30px;
+    line-height: 138%;
+  }
+
+  .video-desc-item-block p:last-of-type {
+    flex: 1 1 544px;
+  }
+
+  .video-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+
+  .video-link > p {
+    display: block;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 190%;
+    text-transform: uppercase;
+  }
+
+  .video-link > p span:first-of-type {
+    color: var(--title-color);
+    display: block;
+  }
+
+  .video-link > p span:last-of-type {
+    color: var(--brown-text-color);
+  }
+
+  .vider-procedur-item {
+    display: flex;
+    column-gap: 177px;
+    justify-content: space-between;
+  }
+}

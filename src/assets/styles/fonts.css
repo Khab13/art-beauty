@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "Kudryashev Display";
+  src: url("../fonts/KudryashevDisplay-Sans.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: "Kudryashev Headline";
+  src: url("../fonts/KudryashevHeadline.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
